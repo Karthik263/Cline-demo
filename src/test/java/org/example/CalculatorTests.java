@@ -1,18 +1,17 @@
-package com.example;
+package org.example;
 
-import org.example.Calculator;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
-public class CalculatorTests {
+class CalculatorTests {
     @Test
-    public void testAdd() {
+    void add_shouldReturnSum_whenInputsArePositive() {
         Calculator calc = new Calculator();
         Assertions.assertEquals(5, calc.add(2, 3));
     }
 
     @Test
-    public void testSubtract() {
+    void subtract_shouldReturnDifference_whenFirstIsGreaterThanSecond() {
         Calculator calc = new Calculator();
         Assertions.assertEquals(1, calc.subtract(3, 2));
     }
